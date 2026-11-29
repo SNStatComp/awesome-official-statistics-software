@@ -1382,3 +1382,18 @@
     method). Also includes functionality for sample allocation.
   gsbpm_name: Design frame and sample
   gsbpm_number: 2.1
+- type: R package
+  name: tigris
+  url: https://cran.r-project.org/package=tigris
+  description: Download TIGER/Line shapefiles from the United States Census Bureau
+    and load them into R as 'sf' objects.
+  gsbpm_name: Access to official statistics
+  gsbpm_number: '7.4'
+  standard:
+  access_to:
+  - US Census Bureau
+  features:
+  - to_df
+  - endpoint_hiding
+  - cartographic queries
+  - caching
