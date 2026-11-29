@@ -1382,3 +1382,14 @@
     method). Also includes functionality for sample allocation.
   gsbpm_name: Design frame and sample
   gsbpm_number: 2.1
+- type: R package
+  name: sondage
+  url: https://cran.r-project.org/package=sondage
+  description: Fast C implementations of single-stage survey sampling algorithms,
+    including equal probability methods (SRS, systematic, Bernoulli), unequal
+    probability methods (conditional Poisson, Sampford, Brewer, systematic PPS,
+    Pareto, sequential Poisson, Chromy's method, and more), balanced sampling via
+    the cube method, and spatially balanced sampling. Also computes joint inclusion
+    probabilities and sampling covariances for variance estimation.
+  gsbpm_name: Sampling
+  gsbpm_number: '4.1'
