@@ -1382,3 +1382,21 @@
     method). Also includes functionality for sample allocation.
   gsbpm_name: Design frame and sample
   gsbpm_number: 2.1
+- type: R package
+  name: srvyrexploR
+  url: https://github.com/tidy-survey-r/srvyrexploR
+  description: Example survey microdata, with design variables, from US official and
+    major surveys, including the Residential Energy Consumption Survey (RECS), the
+    National Crime Victimization Survey (NCVS), the National Survey on Drug Use and
+    Health (NSDUH), the California Health Interview Survey (CHIS), and the American
+    National Election Studies (ANES). Data supplement to the book Exploring Complex
+    Survey Data Analysis Using R.
+  gsbpm_name: Access to official statistics
+  gsbpm_number: '7.4'
+  standard:
+  access_to:
+  - US EIA
+  - US BJS
+  - SAMHSA
+  - UCLA CHIS
+  - ANES
