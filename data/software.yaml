@@ -1383,6 +1383,12 @@
   gsbpm_name: Design frame and sample
   gsbpm_number: 2.1
 - type: R package
+  name: tidycensus
+  url: https://cran.r-project.org/package=tidycensus
+  description: An integrated R interface to several United States Census Bureau
+    APIs and the US Census Bureau's geographic boundary files. Returns Census and
+    ACS data as tidyverse-ready data frames, optionally with feature geometry for
+    mapping and spatial analysis.
   name: tigris
   url: https://cran.r-project.org/package=tigris
   description: Download TIGER/Line shapefiles from the United States Census Bureau
@@ -1395,6 +1401,9 @@
   features:
   - to_df
   - endpoint_hiding
+  - catalogue_retrieval
+  - cartographic queries
+  - caching
   - cartographic queries
   - caching
   name: sondage
