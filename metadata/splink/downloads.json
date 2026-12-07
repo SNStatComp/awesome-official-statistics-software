@@ -2,8 +2,8 @@
   "platform": "PyPI",
   "metric": "downloadsPer30Days",
   "method": "PyPI Stats last_month; excludes known mirrors",
-  "downloadsPer30Days": 1463119,
+  "downloadsPer30Days": 1376337,
   "period": "last_month",
   "source": "https://pypistats.org/api/packages/splink/recent",
-  "generatedAt": "2026-11-16T15:06:45.245Z"
+  "generatedAt": "2026-12-07T13:26:03.460Z"
 }

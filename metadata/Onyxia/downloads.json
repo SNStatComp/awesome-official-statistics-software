@@ -2,6 +2,15 @@
   "platform": "GitHub",
   "metric": "downloadsPer30Days",
   "downloadsPer30Days": null,
-  "unavailableReason": "GitHub returned HTTP 422",
-  "generatedAt": "2026-11-16T15:06:26.389Z"
+  "method": "release asset download-count snapshot",
+  "cumulativeReleaseAssetDownloads": 306772,
+  "rateBasisDays": null,
+  "snapshots": [
+    {
+      "observedAt": "2026-12-07T13:25:43.121Z",
+      "cumulativeDownloads": 306772
+    }
+  ],
+  "source": "https://api.github.com/repos/InseeFrLab/onyxia/releases",
+  "generatedAt": "2026-12-07T13:25:43.124Z"
 }

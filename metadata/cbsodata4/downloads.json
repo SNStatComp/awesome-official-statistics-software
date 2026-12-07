@@ -4,7 +4,7 @@
   "downloadsPer30Days": 0,
   "method": "release asset download-count snapshot delta",
   "cumulativeReleaseAssetDownloads": 0,
-  "rateBasisDays": 10,
+  "rateBasisDays": 21,
   "snapshots": [
     {
       "observedAt": "2026-10-01T14:17:44.647Z",
@@ -25,8 +25,12 @@
     {
       "observedAt": "2026-11-16T15:07:33.283Z",
       "cumulativeDownloads": 0
+    },
+    {
+      "observedAt": "2026-12-07T13:27:02.781Z",
+      "cumulativeDownloads": 0
     }
   ],
   "source": "https://api.github.com/repos/statistiekcbs/cbsodata4/releases",
-  "generatedAt": "2026-11-16T15:07:33.283Z"
+  "generatedAt": "2026-12-07T13:27:02.781Z"
 }

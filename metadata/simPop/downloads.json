@@ -1,9 +1,9 @@
 {
   "platform": "CRAN",
   "metric": "downloadsPer30Days",
-  "downloadsPer30Days": 612,
-  "periodStart": "2026-10-16",
-  "periodEnd": "2026-11-14",
+  "downloadsPer30Days": 759,
+  "periodStart": "2026-11-06",
+  "periodEnd": "2026-12-05",
   "source": "https://cranlogs.r-pkg.org/downloads/total/last-month/simPop",
-  "generatedAt": "2026-11-16T15:07:14.099Z"
+  "generatedAt": "2026-12-07T13:26:37.576Z"
 }

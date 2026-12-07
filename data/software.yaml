@@ -19,6 +19,16 @@
   description: Multistage Sampling Allocation and PSU Selection.
   gsbpm_name: Design frame and sample
   gsbpm_number: '2.1'
+- type: R package
+  name: SampleSelectR
+  url: https://cran.r-project.org/package=SampleSelectR
+  description: Random sampling (SRS), 
+    systematic sampling, and probability proportional to size (PPS) 
+    methods, including systematic and sequential PPS (i.e., Chromy's 
+    method). Also support for sample allocation.
+  gsbpm_name: Design frame and sample
+  gsbpm_number: '2.1'
+
 - type: Excel
   name: SDMX_Matrix_Generator
   url: https://gitlab.com/sis-cc/sdmx-tools/sdmx-matrix-generator
@@ -64,6 +74,14 @@
   description: Implements the sequential Poisson method for drawing probability-proportional-to-size
     samples. Includes tools to coordinate samples with permanent random numbers, draw stratified
     samples, and use other order-sampling methods.
+  gsbpm_name: Sampling
+  gsbpm_number: '4.1'
+- type: R package
+  name: sondage
+  url: https://cran.r-project.org/package=sondage
+  description: Fast single-stage survey sampling algorithms,
+    including equal and unequal probability methods, balanced sampling, and spatially balanced sampling.
+    Also computes joint inclusion probabilities and sampling covariances.
   gsbpm_name: Sampling
   gsbpm_number: '4.1'
 
@@ -258,6 +276,8 @@
   description: Functions to block records using approximate nearest neighbours and grapsh for data deduplication and record linkage
   gsbpm_name: Data integration and record linkage
   gsbpm_number: '5.1'
+
+
 - type: Python
   name: ClassifAI
   url: https://github.com/datasciencecampus/classifAI
@@ -265,6 +285,13 @@
     Generation (RAG) pipelines for text classification tasks in the production of official statistics. By the UK Office for National Statistics.'
   gsbpm_name: Classification and coding
   gsbpm_number: '5.2'
+- type: R package
+  name: codelist
+  url: https://cran.r-project.org/package=codelist
+  description: Hierarchical codelists in R with multi-language support for labels.
+  gsbpm_name: Classification and coding
+  gsbpm_number: '5.2'
+
 - type: R package
   name: validate
   url: https://cran.r-project.org/package=validate
@@ -812,8 +839,24 @@
     based on Dash.'
   gsbpm_name: Visualisation
   gsbpm_number: '7.2'
-
-
+- type: R package
+  name: tigris
+  url: https://cran.r-project.org/package=tigris
+  description: Download TIGER/Line shapefiles from the United States Census Bureau
+    and load them into R as 'sf' objects.
+  gsbpm_name: Visualisation
+  gsbpm_number: '7.2'
+  standard:
+  access_to:
+  - US Census Bureau
+  features:
+  - to_df
+  - endpoint_hiding
+  - catalogue_retrieval
+  - cartographic queries
+  - caching
+  - cartographic queries
+  - caching
 
 - type: R package
   name: rsdmx
@@ -1344,7 +1387,22 @@
 - type: R package
   name: TEMPO
   url: https://cran.r-project.org/package=TEMPO
-  description: Tools for Romanias National Institute of Statistics Tempo Data 
+  description: Tools for Romanias National Institute of Statistics Tempo Online database.
+  gsbpm_name: Access to official statistics
+  gsbpm_number: '7.4'
+  standard: JSON
+  access_to:
+  - Romania
+  features:
+  - to_df
+  - endpoint_hiding
+  - catalogue_retrieval
+  - endpoint_queries
+  - caching
+- type: Python
+  name: tempo-ins
+  url: https://pypi.org/project/tempo-ins
+  description: Find, inspect and download statistical tables from Romanias National Institute of Statistics TEMPO Online database.
   gsbpm_name: Access to official statistics
   gsbpm_number: '7.4'
   standard: JSON
@@ -1374,45 +1432,22 @@
   - endpoint_queries
   - search
 - type: R package
-  name: SampleSelectR
-  url: https://CRAN.R-project.org/package=SampleSelectR
-  description: Randomly select samples using simple random sampling (SRS), 
-    systematic sampling, and various probability proportional to size (PPS) 
-    methods, including systematic PPS and sequential PPS (i.e., Chromy's 
-    method). Also includes functionality for sample allocation.
-  gsbpm_name: Design frame and sample
-  gsbpm_number: 2.1
-- type: R package
   name: tidycensus
   url: https://cran.r-project.org/package=tidycensus
-  description: An integrated R interface to several United States Census Bureau
+  description: An R interface to several United States Census Bureau
     APIs and the US Census Bureau's geographic boundary files. Returns Census and
     ACS data as tidyverse-ready data frames, optionally with feature geometry for
     mapping and spatial analysis.
-  name: tigris
-  url: https://cran.r-project.org/package=tigris
-  description: Download TIGER/Line shapefiles from the United States Census Bureau
-    and load them into R as 'sf' objects.
   gsbpm_name: Access to official statistics
   gsbpm_number: '7.4'
-  standard:
+  standard: JSON
   access_to:
   - US Census Bureau
   features:
   - to_df
   - endpoint_hiding
   - catalogue_retrieval
-  - cartographic queries
-  - caching
-  - cartographic queries
-  - caching
-  name: sondage
-  url: https://cran.r-project.org/package=sondage
-  description: Fast C implementations of single-stage survey sampling algorithms,
-    including equal probability methods (SRS, systematic, Bernoulli), unequal
-    probability methods (conditional Poisson, Sampford, Brewer, systematic PPS,
-    Pareto, sequential Poisson, Chromy's method, and more), balanced sampling via
-    the cube method, and spatially balanced sampling. Also computes joint inclusion
-    probabilities and sampling covariances for variance estimation.
-  gsbpm_name: Sampling
-  gsbpm_number: '4.1'
+
+
+
+

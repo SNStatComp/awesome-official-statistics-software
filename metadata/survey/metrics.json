@@ -5,7 +5,7 @@
   "forks_count": null,
   "forks": null,
   "open_issues_count": null,
-  "downloadsPer30Days": 95725,
+  "downloadsPer30Days": 90063,
   "downloadsUnavailableReason": null,
   "VignetteBuilder": "R.rsp, knitr",
   "vignetteCount": 8,
@@ -52,21 +52,21 @@
     }
   ],
   "vignetteWordCount": 10596,
-  "used_in": 12,
+  "used_in": 13,
   "used_in_scope": "CRAN packages in metadata list",
-  "mentions": 1004,
+  "mentions": 1013,
   "mentionsByJournal": {
     "statistical-journal-of-the-iaos": {
-      "count": 258
+      "count": 259
     },
     "journal-of-official-statistics": {
-      "count": 78
+      "count": 79
     },
     "statistics-in-transition-new-series": {
       "count": 96
     },
     "journal-of-survey-statistics-and-methodology": {
-      "count": 369
+      "count": 376
     },
     "international-statistical-review": {
       "count": 175
@@ -2931,7 +2931,7 @@
     {
       "journalId": "statistical-journal-of-the-iaos",
       "journalTitle": "Statistical Journal of the IAOS",
-      "articleTitle": "More with less: Bethel allocation and precision-preserving sample size reduction via hierarchical Bayes modelling*",
+      "articleTitle": "More with less: Bethel allocation and precision-preserving sample size reduction via hierarchical Bayes modelling",
       "authors": [
         "Siu-Ming Tam"
       ],
@@ -3158,6 +3158,19 @@
       ],
       "publicationYear": 2026,
       "doi": "10.1177/18747655261505645"
+    },
+    {
+      "journalId": "statistical-journal-of-the-iaos",
+      "journalTitle": "Statistical Journal of the IAOS",
+      "articleTitle": "Assessing census data quality and policy utility in Nepal: A PDCA-based analysis of accuracy, relevance, and timeliness",
+      "authors": [
+        "Bidhya Shrestha",
+        "Padma Prasad Khatiwada",
+        "Samir KC",
+        "Pawan Kanel"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.1177/18747655261508328"
     },
     {
       "journalId": "journal-of-official-statistics",
@@ -4089,6 +4102,19 @@
       ],
       "publicationYear": 2026,
       "doi": "10.1177/0282423x261498277"
+    },
+    {
+      "journalId": "journal-of-official-statistics",
+      "journalTitle": "Journal of Official Statistics",
+      "articleTitle": "Trends in Labour Force Survey Response Rates and Components of Nonresponse Bias: Evidence from the 2003 to 2023 Icelandic LFS",
+      "authors": [
+        "Hafsteinn Einarsson",
+        "Joseph W. Sakshaug",
+        "Arndís Vilhjálmsdóttir",
+        "Ólafur Már Sigurðsson"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.1177/0282423x261505762"
     },
     {
       "journalId": "statistics-in-transition-new-series",
@@ -9215,7 +9241,7 @@
     {
       "journalId": "journal-of-survey-statistics-and-methodology",
       "journalTitle": "Journal of Survey Statistics and Methodology",
-      "articleTitle": "Does it Pay to Send Multiple Pre-Paid Incentives? Evidence from A Randomized Experiment",
+      "articleTitle": "Does it Pay to Send Multiple Pre-paid Incentives? Evidence from a Randomized Experiment",
       "authors": [
         "Andrew C Chang",
         "Joanne W Hsu",
@@ -9318,7 +9344,7 @@
     {
       "journalId": "journal-of-survey-statistics-and-methodology",
       "journalTitle": "Journal of Survey Statistics and Methodology",
-      "articleTitle": "Going Online With a Telephone Employee Survey: Effects On Coverage, Nonresponse, and Total Selection Bias",
+      "articleTitle": "Going Online with a Telephone Employee Survey: Effects on Coverage, Nonresponse, and Total Selection Bias",
       "authors": [
         "Jan Mackeben",
         "Joseph W Sakshaug"
@@ -9329,7 +9355,7 @@
     {
       "journalId": "journal-of-survey-statistics-and-methodology",
       "journalTitle": "Journal of Survey Statistics and Methodology",
-      "articleTitle": "The Effects of Alternative Mixed-Mode Household Screening Protocols and Invitation Letter Envelope Types on Participant Recruitment",
+      "articleTitle": "The Effects of Alternative Mixed-mode Household Screening Protocols and Invitation Letter Envelope Types on Participant Recruitment",
       "authors": [
         "Chendi Zhao",
         "Brady T West",
@@ -9356,7 +9382,7 @@
     {
       "journalId": "journal-of-survey-statistics-and-methodology",
       "journalTitle": "Journal of Survey Statistics and Methodology",
-      "articleTitle": "Remind Me! the Effect of Last-Minute Reminders in Online Business Surveys",
+      "articleTitle": "Remind Me! THE Effect of Last-minute Reminders in Online Business Surveys",
       "authors": [
         "Dominik Boddin",
         "Mona Dörner",
@@ -9394,7 +9420,7 @@
     {
       "journalId": "journal-of-survey-statistics-and-methodology",
       "journalTitle": "Journal of Survey Statistics and Methodology",
-      "articleTitle": "Bayesian Estimation of Variance Under Fine Stratification via Mean-Variance Smoothing",
+      "articleTitle": "Bayesian Estimation of Variance Under Fine Stratification Via Mean-variance Smoothing",
       "authors": [
         "Sepideh Mosaferi",
         "Shonosuke Sugasawa"
@@ -9515,6 +9541,21 @@
     {
       "journalId": "journal-of-survey-statistics-and-methodology",
       "journalTitle": "Journal of Survey Statistics and Methodology",
+      "articleTitle": "Interventions to Reduce Online Survey Speeding",
+      "authors": [
+        "Rachel Smilan-Goldstein",
+        "Jill Carle",
+        "Xin (Rosalynn) Yang",
+        "Matthew DeBell",
+        "D Sunshine Hillygus",
+        "Michelle Ruddick"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.1093/jssam/smag018"
+    },
+    {
+      "journalId": "journal-of-survey-statistics-and-methodology",
+      "journalTitle": "Journal of Survey Statistics and Methodology",
       "articleTitle": "Assessing the Reliability of Household Sampling Using Rooftop Data in India",
       "authors": [
         "Douglas Johnson",
@@ -9576,7 +9617,7 @@
     {
       "journalId": "journal-of-survey-statistics-and-methodology",
       "journalTitle": "Journal of Survey Statistics and Methodology",
-      "articleTitle": "Assessing the impact of video interviewing on measurement quality: Evidence from an experimental study on mode effects",
+      "articleTitle": "Assessing the Impact of Video Interviewing on Measurement Quality: Evidence From an Experimental Study on Mode Effects",
       "authors": [
         "Marc Asensio",
         "Matt Brown",
@@ -9616,7 +9657,7 @@
     {
       "journalId": "journal-of-survey-statistics-and-methodology",
       "journalTitle": "Journal of Survey Statistics and Methodology",
-      "articleTitle": "Information Content in Text and Voice Response Formats for Open-Ended Survey Questions",
+      "articleTitle": "Information Content in Text and Voice Response Formats for Open-ended Survey Questions",
       "authors": [
         "Camille Landesvatter",
         "Paul C Bauer"
@@ -9688,6 +9729,17 @@
     {
       "journalId": "journal-of-survey-statistics-and-methodology",
       "journalTitle": "Journal of Survey Statistics and Methodology",
+      "articleTitle": "The Patterns of Attrition in an Australian Household Panel Survey",
+      "authors": [
+        "Nicole Watson",
+        "Alexandru Cernat"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.1093/jssam/smag036"
+    },
+    {
+      "journalId": "journal-of-survey-statistics-and-methodology",
+      "journalTitle": "Journal of Survey Statistics and Methodology",
       "articleTitle": "Spatially Balanced Sampling in Real Time",
       "authors": [
         "Wilmer Prentius",
@@ -9697,6 +9749,64 @@
       ],
       "publicationYear": 2026,
       "doi": "10.1093/jssam/smag039"
+    },
+    {
+      "journalId": "journal-of-survey-statistics-and-methodology",
+      "journalTitle": "Journal of Survey Statistics and Methodology",
+      "articleTitle": "Explaining Heterogeneity in Response Rates using Paradata: A Meta-Analysis on Official Statistics Surveys",
+      "authors": [
+        "Jonas Klingwort",
+        "Jeldrik Bakker",
+        "Vera Toepoel"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.1093/jssam/smag038"
+    },
+    {
+      "journalId": "journal-of-survey-statistics-and-methodology",
+      "journalTitle": "Journal of Survey Statistics and Methodology",
+      "articleTitle": "An Experimental Assessment of Sex Differences in Mode-Induced Social Desirability Bias",
+      "authors": [
+        "Patrick Sturgis",
+        "Jouni Kuha"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.1093/jssam/smag041"
+    },
+    {
+      "journalId": "journal-of-survey-statistics-and-methodology",
+      "journalTitle": "Journal of Survey Statistics and Methodology",
+      "articleTitle": "Earlier Placement of Consent Requests for Administrative Data Linkages: Are All Groups Affected Equally?",
+      "authors": [
+        "Helen Levy",
+        "Mary Beth Ofstedal",
+        "Mick Couper"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.1093/jssam/smag042"
+    },
+    {
+      "journalId": "journal-of-survey-statistics-and-methodology",
+      "journalTitle": "Journal of Survey Statistics and Methodology",
+      "articleTitle": "Savings Versus Debt: How Question Order and Wording Affect Financial Priorities and Allocation Choices",
+      "authors": [
+        "Tom Akana",
+        "Amber Lee"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.1093/jssam/smag045"
+    },
+    {
+      "journalId": "journal-of-survey-statistics-and-methodology",
+      "journalTitle": "Journal of Survey Statistics and Methodology",
+      "articleTitle": "Effectiveness of a Nonresponse Follow-up Strategy Combining CAPI and Knock-to-Nudge Approaches: Evidence from the UK National Readership Survey (PAMCo)",
+      "authors": [
+        "Olga Maslovskaya",
+        "Cristian Domarchi",
+        "Peter W F Smith"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.1093/jssam/smag044"
     },
     {
       "journalId": "journal-of-survey-statistics-and-methodology",
@@ -11982,9 +12092,9 @@
   "pull_requests": null,
   "awesome_metric": 4.7,
   "awesome_metric_breakdown": {
-    "maturity": 4.212400154586326,
+    "maturity": 4.334107209912115,
     "documentation": 4.761013403041046,
-    "use": 4.99051279272549,
+    "use": 4.977273463936431,
     "community": null
   },
   "awesome_metric_method": "See metrics.md in this repo; metrics calculation is still experimental and subject to change."

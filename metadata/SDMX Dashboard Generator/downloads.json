@@ -4,7 +4,7 @@
   "downloadsPer30Days": 0,
   "method": "release asset download-count snapshot delta",
   "cumulativeReleaseAssetDownloads": 0,
-  "rateBasisDays": 10,
+  "rateBasisDays": 21,
   "snapshots": [
     {
       "observedAt": "2026-10-01T14:17:36.646Z",
@@ -25,8 +25,12 @@
     {
       "observedAt": "2026-11-16T15:07:26.472Z",
       "cumulativeDownloads": 0
+    },
+    {
+      "observedAt": "2026-12-07T13:26:54.620Z",
+      "cumulativeDownloads": 0
     }
   ],
   "source": "https://api.github.com/repos/bis-med-it/SDMX-dashboard-generator/releases",
-  "generatedAt": "2026-11-16T15:07:26.473Z"
+  "generatedAt": "2026-12-07T13:26:54.620Z"
 }

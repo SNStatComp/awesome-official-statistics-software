@@ -1,11 +1,11 @@
 {
-  "watchers_count": null,
-  "has_wiki": null,
-  "has_discussions": null,
-  "forks_count": null,
-  "forks": null,
-  "open_issues_count": null,
-  "downloadsPer30Days": 1160,
+  "watchers_count": 91,
+  "has_wiki": true,
+  "has_discussions": false,
+  "forks_count": 14,
+  "forks": 14,
+  "open_issues_count": 5,
+  "downloadsPer30Days": 1560,
   "downloadsUnavailableReason": null,
   "VignetteBuilder": "knitr",
   "vignetteCount": 8,
@@ -18,7 +18,7 @@
     {
       "title": "Making maps with cancensus",
       "url": "https://cran.r-project.org/web/packages/cancensus/vignettes/Making_maps_with_cancensus.html",
-      "wordCount": 502
+      "wordCount": 640
     },
     {
       "title": "Additional datasets: Annual T1FF taxfiler data",
@@ -28,7 +28,7 @@
     {
       "title": "cancensus",
       "url": "https://cran.r-project.org/web/packages/cancensus/vignettes/cancensus.html",
-      "wordCount": 1488
+      "wordCount": 1805
     },
     {
       "title": "Data discovery",
@@ -43,33 +43,33 @@
     {
       "title": "StatCan attribute files",
       "url": "https://cran.r-project.org/web/packages/cancensus/vignettes/statcan_attribute_files.html",
-      "wordCount": 199
+      "wordCount": 593
     },
     {
       "title": "StatCan WDS",
       "url": "https://cran.r-project.org/web/packages/cancensus/vignettes/statcan_wds.html",
-      "wordCount": 318
+      "wordCount": 370
     }
   ],
-  "vignetteWordCount": 5663,
+  "vignetteWordCount": 6564,
   "used_in": 0,
   "used_in_scope": "CRAN packages in metadata list",
   "mentions": 0,
   "mentionsByJournal": {},
   "mentionsFound": [],
   "followers": null,
-  "watchers": null,
-  "subscriptions": null,
+  "watchers": 91,
+  "subscriptions": 3,
   "collaborators": null,
-  "issues": null,
+  "issues": 5,
   "releases": null,
   "pull_requests": null,
-  "awesome_metric": 2.1,
+  "awesome_metric": 2,
   "awesome_metric_breakdown": {
     "maturity": 0,
-    "documentation": 4.664517367202209,
-    "use": 1.532414778837377,
-    "community": null
+    "documentation": 4.765442658432429,
+    "use": 1.5967000646620886,
+    "community": 1.679011174620178
   },
   "awesome_metric_method": "See metrics.md in this repo; metrics calculation is still experimental and subject to change."
 }

@@ -4,7 +4,7 @@
   "downloadsPer30Days": 0,
   "method": "release asset download-count snapshot delta",
   "cumulativeReleaseAssetDownloads": 0,
-  "rateBasisDays": 10,
+  "rateBasisDays": 21,
   "snapshots": [
     {
       "observedAt": "2026-10-01T14:17:26.706Z",
@@ -25,8 +25,12 @@
     {
       "observedAt": "2026-11-16T15:07:18.038Z",
       "cumulativeDownloads": 0
+    },
+    {
+      "observedAt": "2026-12-07T13:26:42.542Z",
+      "cumulativeDownloads": 0
     }
   ],
   "source": "https://api.github.com/repos/sdmx-twg/sdmx-json/releases",
-  "generatedAt": "2026-11-16T15:07:18.038Z"
+  "generatedAt": "2026-12-07T13:26:42.542Z"
 }

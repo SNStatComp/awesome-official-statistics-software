@@ -5,7 +5,7 @@
   "forks_count": null,
   "forks": null,
   "open_issues_count": null,
-  "downloadsPer30Days": 9859,
+  "downloadsPer30Days": 9607,
   "downloadsUnavailableReason": null,
   "VignetteBuilder": null,
   "vignetteCount": 3,
@@ -27,7 +27,7 @@
     }
   ],
   "vignetteWordCount": 4211,
-  "used_in": 7,
+  "used_in": 8,
   "used_in_scope": "CRAN packages in metadata list",
   "mentions": 589,
   "mentionsByJournal": {
@@ -612,7 +612,7 @@
     {
       "journalId": "statistical-journal-of-the-iaos",
       "journalTitle": "Statistical Journal of the IAOS",
-      "articleTitle": "More with less: Bethel allocation and precision-preserving sample size reduction via hierarchical Bayes modelling*",
+      "articleTitle": "More with less: Bethel allocation and precision-preserving sample size reduction via hierarchical Bayes modelling",
       "authors": [
         "Siu-Ming Tam"
       ],
@@ -6872,11 +6872,11 @@
   "issues": null,
   "releases": null,
   "pull_requests": null,
-  "awesome_metric": 3.9,
+  "awesome_metric": 4,
   "awesome_metric_breakdown": {
-    "maturity": 3.4150537304542943,
+    "maturity": 3.6084880671453017,
     "documentation": 3.862602405805955,
-    "use": 4.4969367229620785,
+    "use": 4.491314767572042,
     "community": null
   },
   "awesome_metric_method": "See metrics.md in this repo; metrics calculation is still experimental and subject to change."

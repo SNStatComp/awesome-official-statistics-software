@@ -4,7 +4,7 @@
   "downloadsPer30Days": 0,
   "method": "release asset download-count snapshot delta",
   "cumulativeReleaseAssetDownloads": 0,
-  "rateBasisDays": 10,
+  "rateBasisDays": 21,
   "snapshots": [
     {
       "observedAt": "2026-10-12T17:36:06.270Z",
@@ -17,8 +17,12 @@
     {
       "observedAt": "2026-11-16T15:07:20.155Z",
       "cumulativeDownloads": 0
+    },
+    {
+      "observedAt": "2026-12-07T13:26:45.461Z",
+      "cumulativeDownloads": 0
     }
   ],
   "source": "https://api.github.com/repos/r-tmap/tmapverse/releases",
-  "generatedAt": "2026-11-16T15:07:20.155Z"
+  "generatedAt": "2026-12-07T13:26:45.461Z"
 }

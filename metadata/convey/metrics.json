@@ -5,7 +5,7 @@
   "forks_count": null,
   "forks": null,
   "open_issues_count": null,
-  "downloadsPer30Days": 1263,
+  "downloadsPer30Days": 1219,
   "downloadsUnavailableReason": null,
   "VignetteBuilder": null,
   "vignetteCount": 0,
@@ -81,7 +81,7 @@
   "awesome_metric_breakdown": {
     "maturity": 0,
     "documentation": 0,
-    "use": 2.87245705695807,
+    "use": 2.8647634420048167,
     "community": null
   },
   "awesome_metric_method": "See metrics.md in this repo; metrics calculation is still experimental and subject to change."

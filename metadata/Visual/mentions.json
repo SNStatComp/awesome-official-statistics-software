@@ -218,7 +218,7 @@
     {
       "journalId": "journal-of-survey-statistics-and-methodology",
       "journalTitle": "Journal of Survey Statistics and Methodology",
-      "articleTitle": "Conditions for Uncertainty Reduction in an Estimated Ranking using Differences",
+      "articleTitle": "Conditions for Uncertainty Reduction in an Estimated Ranking Using Differences",
       "authors": [
         "Tommy Wright"
       ],
@@ -438,19 +438,6 @@
     {
       "journalId": "journal-of-computational-and-graphical-statistics",
       "journalTitle": "Journal of Computational and Graphical Statistics",
-      "articleTitle": "ARIES: A Visual Path in the Investigation of Statistical Data",
-      "authors": [
-        "Richard Esposito",
-        "James K. Fox",
-        "Dongyow Lin",
-        "Kevin Tidemann"
-      ],
-      "publicationYear": 1994,
-      "doi": "10.1080/10618600.1994.10474634"
-    },
-    {
-      "journalId": "journal-of-computational-and-graphical-statistics",
-      "journalTitle": "Journal of Computational and Graphical Statistics",
       "articleTitle": "Visual Understanding of Higher-Order Kernels",
       "authors": [
         "J. S. Marron"
@@ -479,6 +466,19 @@
       ],
       "publicationYear": 1995,
       "doi": "10.1080/10618600.1995.10474669"
+    },
+    {
+      "journalId": "journal-of-computational-and-graphical-statistics",
+      "journalTitle": "Journal of Computational and Graphical Statistics",
+      "articleTitle": "ARIES: A Visual Path in the Investigation of Statistical Data",
+      "authors": [
+        "Richard Esposito",
+        "James K. Fox",
+        "Dongyow Lin",
+        "Kevin Tidemann"
+      ],
+      "publicationYear": 1994,
+      "doi": "10.1080/10618600.1994.10474634"
     },
     {
       "journalId": "journal-of-computational-and-graphical-statistics",
@@ -547,13 +547,13 @@
         "id": "statistical-journal-of-the-iaos",
         "title": "Statistical Journal of the IAOS",
         "issn": "1874-7655",
-        "articleCount": 1501
+        "articleCount": 1504
       },
       {
         "id": "journal-of-official-statistics",
         "title": "Journal of Official Statistics",
         "issn": "0282-423X",
-        "articleCount": 181
+        "articleCount": 183
       },
       {
         "id": "statistics-in-transition-new-series",
@@ -565,19 +565,19 @@
         "id": "journal-of-survey-statistics-and-methodology",
         "title": "Journal of Survey Statistics and Methodology",
         "issn": "2325-0984",
-        "articleCount": 627
+        "articleCount": 634
       },
       {
         "id": "international-statistical-review",
         "title": "International Statistical Review",
         "issn": "0306-7734",
-        "articleCount": 2943
+        "articleCount": 2949
       },
       {
         "id": "statistical-methods-and-applications",
         "title": "Statistical Methods & Applications",
         "issn": "2287-7843",
-        "articleCount": 1205
+        "articleCount": 1214
       },
       {
         "id": "the-r-journal",
@@ -595,7 +595,7 @@
         "id": "journal-of-computational-and-graphical-statistics",
         "title": "Journal of Computational and Graphical Statistics",
         "issn": "1061-8600",
-        "articleCount": 2540
+        "articleCount": 2549
       }
     ],
     "unavailable": [
@@ -620,6 +620,6 @@
       "reason": "Google Scholar has no official public search API; automated scraping is unreliable and is not included in the automated mention count."
     }
   ],
-  "searchedAt": "2026-11-16T15:08:43.745Z",
-  "generatedAt": "2026-11-16T15:08:43.745Z"
+  "searchedAt": "2026-12-07T13:31:52.519Z",
+  "generatedAt": "2026-12-07T13:31:52.519Z"
 }

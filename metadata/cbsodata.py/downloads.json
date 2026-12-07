@@ -1,10 +1,10 @@
 {
   "platform": "GitHub",
   "metric": "downloadsPer30Days",
-  "downloadsPer30Days": 0,
+  "downloadsPer30Days": 10,
   "method": "release asset download-count snapshot delta",
-  "cumulativeReleaseAssetDownloads": 197,
-  "rateBasisDays": 10,
+  "cumulativeReleaseAssetDownloads": 204,
+  "rateBasisDays": 21,
   "snapshots": [
     {
       "observedAt": "2026-10-01T14:17:46.329Z",
@@ -25,8 +25,12 @@
     {
       "observedAt": "2026-11-16T15:07:34.388Z",
       "cumulativeDownloads": 197
+    },
+    {
+      "observedAt": "2026-12-07T13:27:04.652Z",
+      "cumulativeDownloads": 204
     }
   ],
   "source": "https://api.github.com/repos/J535D165/cbsodata/releases",
-  "generatedAt": "2026-11-16T15:07:34.388Z"
+  "generatedAt": "2026-12-07T13:27:04.652Z"
 }
