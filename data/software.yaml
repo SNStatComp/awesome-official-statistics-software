@@ -285,13 +285,22 @@
     Generation (RAG) pipelines for text classification tasks in the production of official statistics. By the UK Office for National Statistics.'
   gsbpm_name: Classification and coding
   gsbpm_number: '5.2'
+- type: Python
+  name: rac4os
+  url: https://pypi.org/project/rac4os/
+  description: '[rac4os](https://rac4os.com/) is a Python package for applying Retrieval-Augmented Generation (RAG)
+    to classification against (hierarchical) statistical taxonomies. It offers agentic hierarchy traversal, linear RAG 
+    and agentic RAG, built from modular components that work on any taxonomy you describe once.'
+  license: EUPL-1.2
+  gsbpm_name: Classification and coding
+  gsbpm_number: '5.2' 
 - type: R package
   name: codelist
   url: https://cran.r-project.org/package=codelist
   description: Hierarchical codelists in R with multi-language support for labels.
   gsbpm_name: Classification and coding
   gsbpm_number: '5.2'
-
+  
 - type: R package
   name: validate
   url: https://cran.r-project.org/package=validate
