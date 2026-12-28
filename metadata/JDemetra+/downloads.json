@@ -1,9 +1,9 @@
 {
   "platform": "GitHub",
   "metric": "downloadsPer30Days",
-  "downloadsPer30Days": 1069,
+  "downloadsPer30Days": 293,
   "method": "release asset download-count snapshot delta",
-  "cumulativeReleaseAssetDownloads": 10204,
+  "cumulativeReleaseAssetDownloads": 10409,
   "rateBasisDays": 21,
   "snapshots": [
     {
@@ -29,8 +29,12 @@
     {
       "observedAt": "2026-12-07T13:26:27.912Z",
       "cumulativeDownloads": 10204
+    },
+    {
+      "observedAt": "2026-12-28T19:08:14.452Z",
+      "cumulativeDownloads": 10409
     }
   ],
   "source": "https://api.github.com/repos/jdemetra/jdplus-main/releases",
-  "generatedAt": "2026-12-07T13:26:27.912Z"
+  "generatedAt": "2026-12-28T19:08:14.452Z"
 }

@@ -29,8 +29,12 @@
     {
       "observedAt": "2026-12-07T13:26:54.620Z",
       "cumulativeDownloads": 0
+    },
+    {
+      "observedAt": "2026-12-28T19:08:38.429Z",
+      "cumulativeDownloads": 0
     }
   ],
   "source": "https://api.github.com/repos/bis-med-it/SDMX-dashboard-generator/releases",
-  "generatedAt": "2026-12-07T13:26:54.620Z"
+  "generatedAt": "2026-12-28T19:08:38.429Z"
 }

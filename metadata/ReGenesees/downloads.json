@@ -29,8 +29,12 @@
     {
       "observedAt": "2026-12-07T13:26:20.331Z",
       "cumulativeDownloads": 0
+    },
+    {
+      "observedAt": "2026-12-28T19:08:07.941Z",
+      "cumulativeDownloads": 0
     }
   ],
   "source": "https://api.github.com/repos/DiegoZardetto/ReGenesees/releases",
-  "generatedAt": "2026-12-07T13:26:20.331Z"
+  "generatedAt": "2026-12-28T19:08:07.941Z"
 }

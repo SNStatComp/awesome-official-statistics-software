@@ -29,8 +29,12 @@
     {
       "observedAt": "2026-12-07T13:27:06.579Z",
       "cumulativeDownloads": 0
+    },
+    {
+      "observedAt": "2026-12-28T19:08:50.066Z",
+      "cumulativeDownloads": 0
     }
   ],
   "source": "https://api.github.com/repos/kirajcg/pyscbwrapper/releases",
-  "generatedAt": "2026-12-07T13:27:06.579Z"
+  "generatedAt": "2026-12-28T19:08:50.066Z"
 }

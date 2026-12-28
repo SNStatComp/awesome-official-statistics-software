@@ -29,8 +29,12 @@
     {
       "observedAt": "2026-12-07T13:26:50.462Z",
       "cumulativeDownloads": 0
+    },
+    {
+      "observedAt": "2026-12-28T19:08:34.472Z",
+      "cumulativeDownloads": 0
     }
   ],
   "source": "https://api.github.com/repos/eurostat/Nuts2json/releases",
-  "generatedAt": "2026-12-07T13:26:50.463Z"
+  "generatedAt": "2026-12-28T19:08:34.472Z"
 }

@@ -5,7 +5,7 @@
   "forks_count": null,
   "forks": null,
   "open_issues_count": null,
-  "downloadsPer30Days": 90063,
+  "downloadsPer30Days": 78963,
   "downloadsUnavailableReason": null,
   "VignetteBuilder": "R.rsp, knitr",
   "vignetteCount": 8,
@@ -54,16 +54,16 @@
   "vignetteWordCount": 10596,
   "used_in": 13,
   "used_in_scope": "CRAN packages in metadata list",
-  "mentions": 1013,
+  "mentions": 1020,
   "mentionsByJournal": {
     "statistical-journal-of-the-iaos": {
-      "count": 259
+      "count": 262
     },
     "journal-of-official-statistics": {
       "count": 79
     },
     "statistics-in-transition-new-series": {
-      "count": 96
+      "count": 100
     },
     "journal-of-survey-statistics-and-methodology": {
       "count": 376
@@ -3173,6 +3173,39 @@
       "doi": "10.1177/18747655261508328"
     },
     {
+      "journalId": "statistical-journal-of-the-iaos",
+      "journalTitle": "Statistical Journal of the IAOS",
+      "articleTitle": "Assessing the quality of household headship rates in the 2022 South African Census",
+      "authors": [
+        "Amy Julia Thornton"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.1177/18747655261510529"
+    },
+    {
+      "journalId": "statistical-journal-of-the-iaos",
+      "journalTitle": "Statistical Journal of the IAOS",
+      "articleTitle": "Place attachment as an upstream predictor of residents’ intentions to support child-friendly urban development: statistical modeling in Salzburg, Austria",
+      "authors": [
+        "Nadejda Komendantova",
+        "Masoud Yazdanpanah"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.1177/18747655261514695"
+    },
+    {
+      "journalId": "statistical-journal-of-the-iaos",
+      "journalTitle": "Statistical Journal of the IAOS",
+      "articleTitle": "Trust in official statistics support trust in institutions and politics. Evidence from the OECD survey",
+      "authors": [
+        "Serge Allegrezza",
+        "Wolfgang Langer",
+        "Majlinda Joxhe"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.1177/18747655261518330"
+    },
+    {
       "journalId": "journal-of-official-statistics",
       "journalTitle": "Journal of Official Statistics",
       "articleTitle": "Evaluating Mode Effects in Mixed-Mode Survey Data Using Covariate Adjustment Models",
@@ -5148,6 +5181,52 @@
       ],
       "publicationYear": 2026,
       "doi": "10.59139/stattrans-2026-035"
+    },
+    {
+      "journalId": "statistics-in-transition-new-series",
+      "journalTitle": "Statistics in Transition new series",
+      "articleTitle": "Small-area estimation — a confusion of paradigms",
+      "authors": [
+        "Nicholas T. Longford"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.59139/stattrans-2026-036"
+    },
+    {
+      "journalId": "statistics-in-transition-new-series",
+      "journalTitle": "Statistics in Transition new series",
+      "articleTitle": "The impact of income and health on overall happiness. Polish-Ukrainian comparative studies",
+      "authors": [
+        "Norbert Duczkowski",
+        "Olha Dymnich",
+        "Adam Śliwiński"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.59139/stattrans-2026-037"
+    },
+    {
+      "journalId": "statistics-in-transition-new-series",
+      "journalTitle": "Statistics in Transition new series",
+      "articleTitle": "Estimation of finite population mean in survey sampling with improved ratio type imputation strategies for non-response",
+      "authors": [
+        "Deepjan Gohain",
+        "Tarun Kumari",
+        "B. K. Singh"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.59139/stattrans-2026-039"
+    },
+    {
+      "journalId": "statistics-in-transition-new-series",
+      "journalTitle": "Statistics in Transition new series",
+      "articleTitle": "Regional income inequality in Malaysia: Comparing empirical best predictor and machine-learning-based small area estimation techniques",
+      "authors": [
+        "Khairolnizam Hassan",
+        "Mohsen Ayyash",
+        "Siok Kun Sek"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.59139/stattrans-2026-040"
     },
     {
       "journalId": "journal-of-survey-statistics-and-methodology",
@@ -12094,7 +12173,7 @@
   "awesome_metric_breakdown": {
     "maturity": 4.334107209912115,
     "documentation": 4.761013403041046,
-    "use": 4.977273463936431,
+    "use": 4.948712443005015,
     "community": null
   },
   "awesome_metric_method": "See metrics.md in this repo; metrics calculation is still experimental and subject to change."

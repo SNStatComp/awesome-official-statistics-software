@@ -4,7 +4,7 @@
   "has_discussions": true,
   "forks_count": 13,
   "forks": 13,
-  "open_issues_count": 9,
+  "open_issues_count": 8,
   "downloadsPer30Days": 0,
   "downloadsUnavailableReason": null,
   "VignetteBuilder": null,
@@ -20,7 +20,7 @@
   "watchers": 250,
   "subscriptions": 16,
   "collaborators": null,
-  "issues": 9,
+  "issues": 8,
   "releases": null,
   "pull_requests": null,
   "awesome_metric": 2.7,
@@ -28,7 +28,7 @@
     "maturity": null,
     "documentation": 5,
     "use": 0,
-    "community": 3.1333051874667
+    "community": 3.110475769410692
   },
   "awesome_metric_method": "See metrics.md in this repo; metrics calculation is still experimental and subject to change."
 }

@@ -1,9 +1,9 @@
 {
   "platform": "CRAN",
   "metric": "downloadsPer30Days",
-  "downloadsPer30Days": 654,
-  "periodStart": "2026-11-06",
-  "periodEnd": "2026-12-05",
+  "downloadsPer30Days": 619,
+  "periodStart": "2026-11-28",
+  "periodEnd": "2026-12-27",
   "source": "https://cranlogs.r-pkg.org/downloads/total/last-month/cdlTools",
-  "generatedAt": "2026-12-07T13:27:10.197Z"
+  "generatedAt": "2026-12-28T19:08:53.568Z"
 }

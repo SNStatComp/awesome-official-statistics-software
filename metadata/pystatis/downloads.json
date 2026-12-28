@@ -2,8 +2,8 @@
   "platform": "PyPI",
   "metric": "downloadsPer30Days",
   "method": "PyPI Stats last_month; excludes known mirrors",
-  "downloadsPer30Days": 849,
+  "downloadsPer30Days": 743,
   "period": "last_month",
   "source": "https://pypistats.org/api/packages/pystatis/recent",
-  "generatedAt": "2026-12-07T13:27:15.251Z"
+  "generatedAt": "2026-12-28T19:08:58.466Z"
 }

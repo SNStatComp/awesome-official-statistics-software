@@ -1,9 +1,9 @@
 {
   "platform": "GitHub",
   "metric": "downloadsPer30Days",
-  "downloadsPer30Days": 409,
+  "downloadsPer30Days": 220,
   "method": "release asset download-count snapshot delta",
-  "cumulativeReleaseAssetDownloads": 1656,
+  "cumulativeReleaseAssetDownloads": 1810,
   "rateBasisDays": 21,
   "snapshots": [
     {
@@ -29,8 +29,12 @@
     {
       "observedAt": "2026-12-07T13:26:08.084Z",
       "cumulativeDownloads": 1656
+    },
+    {
+      "observedAt": "2026-12-28T19:07:56.493Z",
+      "cumulativeDownloads": 1810
     }
   ],
   "source": "https://api.github.com/repos/datasciencecampus/classifAI/releases",
-  "generatedAt": "2026-12-07T13:26:08.084Z"
+  "generatedAt": "2026-12-28T19:07:56.493Z"
 }

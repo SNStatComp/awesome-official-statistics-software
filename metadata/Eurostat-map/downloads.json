@@ -29,8 +29,12 @@
     {
       "observedAt": "2026-12-07T13:26:48.168Z",
       "cumulativeDownloads": 0
+    },
+    {
+      "observedAt": "2026-12-28T19:08:32.337Z",
+      "cumulativeDownloads": 0
     }
   ],
   "source": "https://api.github.com/repos/eurostat/eurostat-map/releases",
-  "generatedAt": "2026-12-07T13:26:48.168Z"
+  "generatedAt": "2026-12-28T19:08:32.337Z"
 }

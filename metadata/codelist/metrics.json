@@ -5,17 +5,23 @@
   "forks_count": null,
   "forks": null,
   "open_issues_count": null,
-  "downloadsPer30Days": null,
+  "downloadsPer30Days": 385,
   "downloadsUnavailableReason": null,
   "VignetteBuilder": "simplermarkdown",
-  "vignetteCount": null,
-  "vignettes": null,
-  "vignetteWordCount": null,
+  "vignetteCount": 1,
+  "vignettes": [
+    {
+      "title": "Introduction to working with code lists",
+      "url": "https://cran.r-project.org/web/packages/codelist/vignettes/introduction.html",
+      "wordCount": 1228
+    }
+  ],
+  "vignetteWordCount": 1228,
   "used_in": 1,
   "used_in_scope": "CRAN packages in metadata list",
-  "mentions": null,
-  "mentionsByJournal": null,
-  "mentionsFound": null,
+  "mentions": 0,
+  "mentionsByJournal": {},
+  "mentionsFound": [],
   "followers": null,
   "watchers": null,
   "subscriptions": null,
@@ -23,11 +29,11 @@
   "issues": null,
   "releases": null,
   "pull_requests": null,
-  "awesome_metric": 3.1,
+  "awesome_metric": 1.9,
   "awesome_metric_breakdown": {
     "maturity": 1.138351243484765,
-    "documentation": 5,
-    "use": null,
+    "documentation": 3.4072452419644765,
+    "use": 1.2932925290018766,
     "community": null
   },
   "awesome_metric_method": "See metrics.md in this repo; metrics calculation is still experimental and subject to change."

@@ -29,8 +29,12 @@
     {
       "observedAt": "2026-12-07T13:26:56.510Z",
       "cumulativeDownloads": 0
+    },
+    {
+      "observedAt": "2026-12-28T19:08:40.681Z",
+      "cumulativeDownloads": 0
     }
   ],
   "source": "https://api.github.com/repos/khaeru/sdmx/releases",
-  "generatedAt": "2026-12-07T13:26:56.510Z"
+  "generatedAt": "2026-12-28T19:08:40.681Z"
 }

@@ -2,10 +2,10 @@
   "watchers_count": 111,
   "has_wiki": true,
   "has_discussions": true,
-  "forks_count": 33,
-  "forks": 33,
-  "open_issues_count": 14,
-  "downloadsPer30Days": 1928,
+  "forks_count": 34,
+  "forks": 34,
+  "open_issues_count": 16,
+  "downloadsPer30Days": 2034,
   "downloadsUnavailableReason": null,
   "VignetteBuilder": "knitr",
   "vignetteCount": 1,
@@ -26,15 +26,15 @@
   "watchers": 111,
   "subscriptions": 27,
   "collaborators": null,
-  "issues": 14,
+  "issues": 16,
   "releases": null,
   "pull_requests": null,
   "awesome_metric": 2.6,
   "awesome_metric_breakdown": {
     "maturity": 1.8042440335726506,
     "documentation": 3.7846896792561613,
-    "use": 1.6426646870286576,
-    "community": 3.319316368623882
+    "use": 1.6542807698977842,
+    "community": 3.3510995214459536
   },
   "awesome_metric_method": "See metrics.md in this repo; metrics calculation is still experimental and subject to change."
 }

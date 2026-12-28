@@ -2,8 +2,8 @@
   "platform": "PyPI",
   "metric": "downloadsPer30Days",
   "method": "PyPI Stats last_month; excludes known mirrors",
-  "downloadsPer30Days": 49,
+  "downloadsPer30Days": 51,
   "period": "last_month",
   "source": "https://pypistats.org/api/packages/banffprocessor/recent",
-  "generatedAt": "2026-12-07T13:26:15.627Z"
+  "generatedAt": "2026-12-28T19:08:03.936Z"
 }

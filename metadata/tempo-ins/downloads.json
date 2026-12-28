@@ -1,0 +1,9 @@
+{
+  "platform": "PyPI",
+  "metric": "downloadsPer30Days",
+  "method": "PyPI Stats last_month; excludes known mirrors",
+  "downloadsPer30Days": 82,
+  "period": "last_month",
+  "source": "https://pypistats.org/api/packages/tempo-ins/recent",
+  "generatedAt": "2026-12-28T19:09:01.032Z"
+}

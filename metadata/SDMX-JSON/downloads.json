@@ -29,8 +29,12 @@
     {
       "observedAt": "2026-12-07T13:26:42.542Z",
       "cumulativeDownloads": 0
+    },
+    {
+      "observedAt": "2026-12-28T19:08:27.539Z",
+      "cumulativeDownloads": 0
     }
   ],
   "source": "https://api.github.com/repos/sdmx-twg/sdmx-json/releases",
-  "generatedAt": "2026-12-07T13:26:42.542Z"
+  "generatedAt": "2026-12-28T19:08:27.539Z"
 }

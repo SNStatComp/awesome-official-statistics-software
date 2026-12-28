@@ -2,10 +2,10 @@
   "watchers_count": 147,
   "has_wiki": true,
   "has_discussions": false,
-  "forks_count": 22,
-  "forks": 22,
-  "open_issues_count": 11,
-  "downloadsPer30Days": 774,
+  "forks_count": 23,
+  "forks": 23,
+  "open_issues_count": 12,
+  "downloadsPer30Days": 860,
   "downloadsUnavailableReason": null,
   "VignetteBuilder": null,
   "vignetteCount": 0,
@@ -13,10 +13,10 @@
   "vignetteWordCount": 0,
   "used_in": 0,
   "used_in_scope": "CRAN packages in metadata list",
-  "mentions": 17,
+  "mentions": 18,
   "mentionsByJournal": {
     "statistical-journal-of-the-iaos": {
-      "count": 10
+      "count": 11
     },
     "statistics-in-transition-new-series": {
       "count": 5
@@ -136,6 +136,18 @@
       "doi": "10.1177/18747655261493690"
     },
     {
+      "journalId": "statistical-journal-of-the-iaos",
+      "journalTitle": "Statistical Journal of the IAOS",
+      "articleTitle": "Trust in official statistics support trust in institutions and politics. Evidence from the OECD survey",
+      "authors": [
+        "Serge Allegrezza",
+        "Wolfgang Langer",
+        "Majlinda Joxhe"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.1177/18747655261518330"
+    },
+    {
       "journalId": "statistics-in-transition-new-series",
       "journalTitle": "Statistics in Transition new series",
       "articleTitle": "ANOTHER LOOK AT THE STATIONARITY OF INFLATION RATES IN OECD COUNTRIES: APPLICATION OF STRUCTURAL BREAK-GARCH-BASED UNIT ROOT TESTS",
@@ -214,15 +226,15 @@
   "watchers": 147,
   "subscriptions": 13,
   "collaborators": null,
-  "issues": 11,
+  "issues": 12,
   "releases": null,
   "pull_requests": null,
   "awesome_metric": 1.9,
   "awesome_metric_breakdown": {
     "maturity": 0,
     "documentation": 1.6666666666666665,
-    "use": 3.818069251767766,
-    "community": 2.148104528202942
+    "use": 3.8853170846594596,
+    "community": 2.172294224563294
   },
   "awesome_metric_method": "See metrics.md in this repo; metrics calculation is still experimental and subject to change."
 }

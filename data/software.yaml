@@ -953,6 +953,19 @@
   - catalogue_retrieval
   - search
 - type: R package
+  name: readoecd
+  url: https://cran.r-project.org/package=readoecd
+  description: Download data from the OECD
+  gsbpm_name: Access to official statistics
+  gsbpm_number: '7.4'
+  standard:
+  access_to:
+  - OECD
+  features:
+  - to_df
+  - endpoint_hiding
+  - caching
+- type: R package
   name: sorvi
   url: https://cran.r-project.org/package=sorvi
   description: Finnish Open Government Data Toolkit, historical maps
@@ -1518,19 +1531,6 @@
   - catalogue_retrieval
   - search
   - endpoint_queries
-- type: R package
-  name: readoecd
-  url: https://cran.r-project.org/package=readoecd
-  description: Download data from the OECD.
-  gsbpm_name: Access to official statistics
-  gsbpm_number: '7.4'
-  standard:
-  access_to:
-  - OECD
-  features:
-  - to_df
-  - endpoint_hiding
-  - caching
 - type: R package
   name: comtrade
   url: https://cran.r-project.org/package=comtrade

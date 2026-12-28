@@ -29,8 +29,12 @@
     {
       "observedAt": "2026-12-07T13:25:54.352Z",
       "cumulativeDownloads": 0
+    },
+    {
+      "observedAt": "2026-12-28T19:07:42.906Z",
+      "cumulativeDownloads": 0
     }
   ],
   "source": "https://api.github.com/repos/SummaIstat/GUrlSearcher/releases",
-  "generatedAt": "2026-12-07T13:25:54.352Z"
+  "generatedAt": "2026-12-28T19:07:42.906Z"
 }

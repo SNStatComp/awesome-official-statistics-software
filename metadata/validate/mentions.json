@@ -1,9 +1,9 @@
 {
   "package": "validate",
-  "mentions": 22,
+  "mentions": 23,
   "mentionsByJournal": {
     "statistical-journal-of-the-iaos": {
-      "count": 8
+      "count": 9
     },
     "journal-of-official-statistics": {
       "count": 3
@@ -118,6 +118,18 @@
       ],
       "publicationYear": 2026,
       "doi": "10.1177/18747655261484262"
+    },
+    {
+      "journalId": "statistical-journal-of-the-iaos",
+      "journalTitle": "Statistical Journal of the IAOS",
+      "articleTitle": "Trust in official statistics support trust in institutions and politics. Evidence from the OECD survey",
+      "authors": [
+        "Serge Allegrezza",
+        "Wolfgang Langer",
+        "Majlinda Joxhe"
+      ],
+      "publicationYear": 2026,
+      "doi": "10.1177/18747655261518330"
     },
     {
       "journalId": "journal-of-official-statistics",
@@ -303,19 +315,19 @@
         "id": "statistical-journal-of-the-iaos",
         "title": "Statistical Journal of the IAOS",
         "issn": "1874-7655",
-        "articleCount": 1504
+        "articleCount": 1510
       },
       {
         "id": "journal-of-official-statistics",
         "title": "Journal of Official Statistics",
         "issn": "0282-423X",
-        "articleCount": 183
+        "articleCount": 184
       },
       {
         "id": "statistics-in-transition-new-series",
         "title": "Statistics in Transition new series",
         "issn": "1234-7655",
-        "articleCount": 563
+        "articleCount": 574
       },
       {
         "id": "journal-of-survey-statistics-and-methodology",
@@ -327,13 +339,13 @@
         "id": "international-statistical-review",
         "title": "International Statistical Review",
         "issn": "0306-7734",
-        "articleCount": 2949
+        "articleCount": 2952
       },
       {
         "id": "statistical-methods-and-applications",
         "title": "Statistical Methods & Applications",
         "issn": "2287-7843",
-        "articleCount": 1214
+        "articleCount": 1206
       },
       {
         "id": "the-r-journal",
@@ -351,7 +363,7 @@
         "id": "journal-of-computational-and-graphical-statistics",
         "title": "Journal of Computational and Graphical Statistics",
         "issn": "1061-8600",
-        "articleCount": 2549
+        "articleCount": 2570
       }
     ],
     "unavailable": [
@@ -376,6 +388,6 @@
       "reason": "Google Scholar has no official public search API; automated scraping is unreliable and is not included in the automated mention count."
     }
   ],
-  "searchedAt": "2026-12-07T13:31:52.007Z",
-  "generatedAt": "2026-12-07T13:31:52.007Z"
+  "searchedAt": "2026-12-28T19:11:08.068Z",
+  "generatedAt": "2026-12-28T19:11:08.068Z"
 }

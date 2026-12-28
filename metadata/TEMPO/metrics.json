@@ -5,7 +5,7 @@
   "forks_count": 0,
   "forks": 0,
   "open_issues_count": 0,
-  "downloadsPer30Days": 525,
+  "downloadsPer30Days": 503,
   "downloadsUnavailableReason": null,
   "VignetteBuilder": "knitr",
   "vignetteCount": 1,
@@ -33,7 +33,7 @@
   "awesome_metric_breakdown": {
     "maturity": 0,
     "documentation": 3.8137737582728137,
-    "use": 1.3604916903747104,
+    "use": 1.3512140945789806,
     "community": 0
   },
   "awesome_metric_method": "See metrics.md in this repo; metrics calculation is still experimental and subject to change."
