@@ -1432,6 +1432,121 @@
   - endpoint_queries
   - search
 - type: R package
+  name: ons
+  url: https://cran.r-project.org/package=ons
+  description: Download time series from the UK Office for National Statistics.
+  gsbpm_name: Access to official statistics
+  gsbpm_number: '7.4'
+  standard:
+  access_to:
+  - ONS
+  features:
+  - to_df
+  - endpoint_hiding
+  - search
+  - caching
+- type: R package
+  name: boe
+  url: https://cran.r-project.org/package=boe
+  description: Download data from the Bank of England's Interactive Statistical Database.
+  gsbpm_name: Access to official statistics
+  gsbpm_number: '7.4'
+  standard:
+  access_to:
+  - BoE
+  features:
+  - to_df
+  - endpoint_hiding
+  - catalogue_retrieval
+  - search
+  - caching
+- type: R package
+  name: hmrc
+  url: https://cran.r-project.org/package=hmrc
+  description: Download statistics published by HM Revenue and Customs, such as tax receipts and tax gap estimates.
+  gsbpm_name: Access to official statistics
+  gsbpm_number: '7.4'
+  standard:
+  access_to:
+  - HMRC
+  features:
+  - to_df
+  - endpoint_hiding
+  - search
+  - caching
+- type: R package
+  name: ato
+  url: https://cran.r-project.org/package=ato
+  description: Download Taxation Statistics published by the Australian Taxation Office.
+  gsbpm_name: Access to official statistics
+  gsbpm_number: '7.4'
+  standard:
+  access_to:
+  - ATO
+  features:
+  - to_df
+  - endpoint_hiding
+  - catalogue_retrieval
+  - caching
+- type: R package
+  name: readecb
+  url: https://cran.r-project.org/package=readecb
+  description: Download data from the European Central Bank Data Portal.
+  gsbpm_name: Access to official statistics
+  gsbpm_number: '7.4'
+  standard: SDMX
+  access_to:
+  - ECB
+  features:
+  - to_df
+  - endpoint_hiding
+  - catalogue_retrieval
+  - endpoint_queries
+  - caching
+- type: R package
+  name: readimf
+  url: https://cran.r-project.org/package=readimf
+  description: Download data from the International Monetary Fund data portal through its SDMX 3.0 API.
+  gsbpm_name: Access to official statistics
+  gsbpm_number: '7.4'
+  standard: SDMX
+  access_to:
+  - IMF
+  features:
+  - to_df
+  - endpoint_hiding
+  - catalogue_retrieval
+  - search
+  - endpoint_queries
+- type: R package
+  name: readoecd
+  url: https://cran.r-project.org/package=readoecd
+  description: Download data from the OECD.
+  gsbpm_name: Access to official statistics
+  gsbpm_number: '7.4'
+  standard:
+  access_to:
+  - OECD
+  features:
+  - to_df
+  - endpoint_hiding
+  - caching
+- type: R package
+  name: comtrade
+  url: https://cran.r-project.org/package=comtrade
+  description: Download international merchandise and services trade statistics from UN Comtrade.
+  gsbpm_name: Access to official statistics
+  gsbpm_number: '7.4'
+  standard:
+  access_to:
+  - UN Comtrade
+  features:
+  - to_df
+  - endpoint_hiding
+  - catalogue_retrieval
+  - endpoint_queries
+  - caching
+- type: R package
   name: tidycensus
   url: https://cran.r-project.org/package=tidycensus
   description: An R interface to several United States Census Bureau
